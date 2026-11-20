@@ -1,9 +1,290 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" version="29.2.9">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0">
   <diagram name="Page-1" id="ZA3ZQodN6_veq62dtDCa">
-    <mxGraphModel dx="2374" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1172" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-3" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1;fontFamily=noto sans;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;labelPerimeter=1;" value="Start" vertex="1">
+          <mxGeometry height="40" width="40" x="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-5" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-4" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-10" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-9" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;shapeInsidePadding=2;overflow=visible;verticalAlign=middle;fontSize=11;fontFamily=noto sans;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;Restricted AI&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="480" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-4" parent="1" style="ellipse;html=1;shapeInside=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;verticalAlign=middle;labelPosition=right;verticalLabelPosition=middle;align=left;labelPerimeter=1;fontFamily=noto sans;" value="Do Not use" vertex="1">
+          <mxGeometry height="40" width="40" x="960" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-7" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-8" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0104" as="geometry">
+            <mxPoint x="440" y="100" as="sourcePoint" />
+            <mxPoint x="660" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-8" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_1;align=right;pointerEvents=1;rotation=0;horizontal=1;movableLabel=1;direction=west;fontSize=10;fontFamily=noto sans;" value="&lt;i&gt;&lt;b&gt;QGEA&lt;/b&gt;&lt;/i&gt;&lt;div&gt;&lt;i&gt;Restricted applications, products&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;and web services policy&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="380" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-19" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-18" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;shapeInsidePadding=2;overflow=visible;verticalAlign=middle;fontSize=11;fontFamily=noto sans;" value="Pre-Approved Pattern" vertex="1">
+          <mxGeometry height="80" width="120" x="480" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-11" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-12" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="350" as="sourcePoint" />
+            <mxPoint x="660" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-15" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="995.0000000000002" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=11;fontFamily=noto sans;" value="Approval:&lt;div&gt;Capability Owner&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;at Director level or above&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="760" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-16" parent="1" style="ellipse;html=1;shapeInside=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;verticalAlign=middle;labelPosition=right;verticalLabelPosition=middle;align=left;labelPerimeter=1;fontFamily=noto sans;" value="Proceed to&amp;nbsp;&lt;div&gt;DADB review&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="960" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-22" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-20" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-18" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;shapeInsidePadding=2;overflow=visible;verticalAlign=middle;fontSize=11;container=0;double=0;fontFamily=noto sans;" value="Custom GenAI Capability" vertex="1">
+          <mxGeometry height="80" width="120" x="480" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-24" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-23" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-27" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-25" value="Yes">
+          <mxGeometry relative="1" x="-0.7778" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-20" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;shapeInsidePadding=2;overflow=visible;verticalAlign=middle;fontSize=11;container=0;double=0;fontFamily=noto sans;" value="Allowable GenAI Model" vertex="1">
+          <mxGeometry height="80" width="120" x="760" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-23" parent="1" style="ellipse;html=1;shapeInside=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;verticalAlign=middle;labelPosition=right;verticalLabelPosition=middle;align=left;labelPerimeter=1;fontFamily=noto sans;" value="Contact DIS" vertex="1">
+          <mxGeometry height="40" width="40" x="960" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-63" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.303;exitY=1;exitDx=0;exitDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-60">
+          <mxGeometry relative="1" x="-0.7326" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;dashPattern=8 8;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fontStyle=1;fontFamily=noto sans;arcSize=4;fontSize=18;" value="Risk Assessment - Answer All Screening Questions" vertex="1">
+          <mxGeometry height="840" width="1320" x="20" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-26" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-25" value="No">
+          <mxGeometry relative="1" x="-0.7778" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="Could the AI system affect human rights, employment, or vulnerable and marginalised people, including through bias, stereotyping or discrimination?" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="Does the AI system operate in a legally regulated domain, a high-risk operational context, influence government spending or allocation of funding, or require compliance with external frameworks, policies or agreements?" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="Can the AI system access, process, store, transmit or generate personal, sensitive, confidential, protected or commercial information during development or operation?" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="Can the AI interact directly with people, initiate actions with significant autonomy, materially influence decisions, or make decisions?" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="Could the AI operate at a scale, speed, volume, or complexity make meaningful human oversight or timely intervention difficult?" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-33" parent="1" style="rounded=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;align=center;whiteSpace=wrap;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="Could incorrect decisions or harmful outcomes be difficult to detect, report, prevent, contest, reverse or remedy?" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Could the AI system prompt or manipulate users into disclosing unnecessary, unsolicited or out-of-scope information?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Does the AI system rely on data sources for training or input that cannot be identified and validated for reliability?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Could decisions or actions made or influenced by the AI be difficult to defend, explain, test, verify, audit or statistically evaluate?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-42" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;entryPerimeter=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-43" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0015" as="geometry">
+            <mxPoint x="880" y="339.9999999999999" as="sourcePoint" />
+            <mxPoint x="940" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-43" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;rotation=0;horizontal=1;movableLabel=1;direction=east;fontSize=10;fontFamily=noto sans;fontStyle=2" value="&lt;b&gt;Australian Government&lt;/b&gt;&lt;div&gt;Information Use with Generative Artificial Intelligence.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="940" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Could the AI system be repurposed beyond its intended scope, used for unintended purposes or used for multiple purposes?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Will the AI system be used without a documented user guide covering acceptable use, limitations, prohibited uses and disclosure requirements?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Does the AI system provide data or functionality directly to the public, other agencies, external organisations, or external systems?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Could use of the AI system affect users&#39; skills, relationships, job satisfaction, or autonomy,&amp;nbsp; or devalue human labour?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-56" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-51" value="">
+          <mxGeometry relative="1" x="-0.9111" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad9d5;strokeColor=#ae4132;fontFamily=noto sans;" value="High Risk Triggers" vertex="1">
+          <mxGeometry height="520" width="60" x="580" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-59" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-52" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="1170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=noto sans;" value="Moderate Risk Triggers" vertex="1">
+          <mxGeometry height="220" width="60" x="580" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-68" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-64" value="0">
+          <mxGeometry relative="1" x="-0.4615" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-51" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;fontFamily=noto sans;" value="High-Risk&lt;div&gt;Count&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="680" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-67" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-66" value="1or&lt;div&gt;more&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1000" y="919.9999999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-76" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-57" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="910" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-87" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontFamily=noto sans;" value="Risk specific explanatory questions" vertex="1">
+          <mxGeometry height="80" width="120" x="1120" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-92" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-102" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xHAyd3BpNNuA5nX3EC6i-97" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;dashPattern=8 8;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fontStyle=1;fontFamily=noto sans;arcSize=4;fontSize=18;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.410256,0,0,0,0]];" value="Values Assessment" vertex="1">
+          <mxGeometry height="260" width="800" x="20" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Does review of the Australia’s AI Ethics Principles identify any material benefit, harm, value conflict or assurance gap not already addressed in this assessment or referenced evidence?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="520" x="40" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;" value="&lt;div&gt;Could the ongoing environmental impacts, social effects, or financial costs of using the AI system be disproportionate to its expected benefits?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="520" x="40" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-88" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=noto sans;" value="Low Risk" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=noto sans;" value="Moderate risk" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-66" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontFamily=noto sans;" value="High Risk" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-70" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-52" value="0">
+          <mxGeometry relative="1" x="0.0833" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="840" y="800" as="sourcePoint" />
+            <mxPoint x="920" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=noto sans;" value="Values specific explanatory questions" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-75" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=noto sans;" value="Values Triggers" vertex="1">
+          <mxGeometry height="200" width="60" x="580" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-52" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;fontFamily=noto sans;" value="Moderate-Risk Count" vertex="1">
+          <mxGeometry height="80" width="120" x="680" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-79" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-65" value="1 or&lt;div&gt;more&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="950" y="960" as="sourcePoint" />
+            <mxPoint x="1190" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-80" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-57" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="1040" as="sourcePoint" />
+            <mxPoint x="1700" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;dashPattern=8 8;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fontStyle=1;fontFamily=noto sans;arcSize=4;fontSize=18;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.410256,0,0,0,0]];" value="Approval" vertex="1">
+          <mxGeometry height="440" width="480" x="860" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-89" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-85" value="Single division">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-83" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;fontFamily=noto sans;" value="Scope of users" vertex="1">
+          <mxGeometry height="80" width="120" x="1120" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=11;fontFamily=noto sans;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;div&gt;&lt;b&gt;Approval by Capability Owner&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Director level or above&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="880" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-85" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=11;fontFamily=noto sans;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Endorsed by DGSC&lt;div&gt;&lt;b&gt;Approval by DDG&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="1040" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=11;fontFamily=noto sans;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Endorsed by DGSC&lt;div&gt;&lt;b&gt;Approval by ELT&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="1200" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-90" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=noto sans;" target="xHAyd3BpNNuA5nX3EC6i-86" value="Multiple divisions">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1171" y="1500" as="sourcePoint" />
+            <mxPoint x="1130" y="1540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-93" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=noto sans;exitX=0.481;exitY=1;exitDx=0;exitDy=0;" target="xHAyd3BpNNuA5nX3EC6i-94" value="">
+          <mxGeometry relative="1" x="-0.3388" as="geometry">
+            <mxPoint x="990" y="1730" as="sourcePoint" />
+            <mxPoint x="1105.0000000000002" y="1770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-94" parent="1" style="ellipse;html=1;shapeInside=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;verticalAlign=middle;labelPosition=right;verticalLabelPosition=middle;align=left;labelPerimeter=1;fontFamily=noto sans;" value="Proceed to&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DADB review&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="1120" y="1860" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-103" edge="1" parent="1" source="xHAyd3BpNNuA5nX3EC6i-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="xHAyd3BpNNuA5nX3EC6i-82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-97" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;dashPattern=8 8;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fontStyle=1;fontFamily=noto sans;arcSize=4;fontSize=18;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.410256,0,0,0,0]];" value="Assurance Statements - answer if any risk or value answer is Yes" vertex="1">
+          <mxGeometry height="280" width="800" x="20" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-98" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;fontColor=#333333;" value="&lt;div&gt;What controls are required for the AI to operate safely within its approved use?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;fontColor=#333333;" value="&lt;div&gt;Who is responsible for monitoring and evaluating the AI?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;fontColor=#333333;" value="&lt;div&gt;Which supporting assessments are required or already approved?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="xHAyd3BpNNuA5nX3EC6i-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;opacity=50;opacityGroup=1;fontFamily=noto sans;fontSize=12;fontColor=#333333;" value="&lt;div&gt;Assessment completeness check&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="520" x="40" y="1880" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
