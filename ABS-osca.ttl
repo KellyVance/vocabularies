@@ -4,6 +4,7 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xml: <http://www.w3.org/XML/1998/namespace>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
@@ -31,6 +32,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 		osca:8 ;
 	skos:notation "OSCA"@en ;
 	skos:prefLabel "Occupation Standard Classification for Australia"@en .
+
+<https://linked.data.gov.au/org/qld-detsi>
+    a schema:Organization ;
+    schema:name "Department of the Environment, Tourism, Science and Innovation" ;
+    schema:url "https://www.detsi.qld.gov.au/"^^xsd:anyURI ;
+    prov:wasDerivedFrom <https://linked.data.gov.au/org/des> ;
+.
 
 osca:1 a skos:Concept ;
     dcterms:source "https://www.abs.gov.au/statistics/classifications/osca-occupation-standard-classification-australia/2024-version-1-0"^^xsd:anyURI ;
@@ -15771,5 +15779,5 @@ osca:899999 a skos:Concept ;
     skos:broader osca:8999 ;
     skos:definition """This occupation group covers Labourers not elsewhere classified."""@en ;
     skos:notation "899999" ;
-    skos:prefLabel "Labourers nec"@en ."
+    skos:prefLabel "Labourers nec"@en .
 
