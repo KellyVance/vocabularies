@@ -10,10 +10,11 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/def/osca> a owl:Ontology ,
 		skos:ConceptScheme ;
-	dcterms:created "2024-12-14"^^xsd:date ;
-	dcterms:creator <https://linked.data.gov.au/org/abs>;
-	dcterms:modified "2024-12-14"^^xsd:date ;
-	dcterms:publisher <https://linked.data.gov.au/org/abs>;
+	dcterms:created "2026-12-02"^^xsd:date ;
+	dcterms:creator <https://linked.data.gov.au/org/qld-detsi>;
+	dcterms:modified "2026-12-02"^^xsd:date ;
+	dcterms:publisher <https://linked.data.gov.au/org/qld-detsi>;
+	dcterms:rightsHolder <https://linked.data.gov.au/org/abs>;
     dcterms:provenance "Released with OSCA - Occupation Standard Classification for Australia (2024, Version 1.0)";
 	dcterms:references 
 		<https://www.abs.gov.au/statistics/classifications/osca-occupation-standard-classification-australia/2024-version-1-0> ;
