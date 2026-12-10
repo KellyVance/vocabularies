@@ -1,0 +1,147 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdo: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix gbif-ts: <http://rs.gbif.org/vocabulary/iucn/threat_status/> .
+@prefix threat-cs: <https://linked.data.gov.au/def/threat-status-australia> .
+@prefix threat: <https://linked.data.gov.au/def/threat-status-australia/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://linked.data.gov.au/def/threat-status-australia> a skos:ConceptScheme ;
+    dcterms:description "The IUCN Red List Categories and Criteria were developed for assessing extinction risk at the global level, considering the global population of a taxon. The threat statuses in this vocabulary also include two additional regional statuses from IUCN used for non-endemic species at regional or national levels (RE & NA)."@en ;
+    skos:definition "The IUCN Red List Categories and Criteria were developed for assessing extinction risk at the global level, considering the global population of a taxon. The threat statuses in this vocabulary also include two additional regional statuses from IUCN used for non-endemic species at regional or national levels (RE & NA)."@en ;
+    dcterms:creator <https://linked.data.gov.au/org/des> ;
+    skos:historyNote "This vocabulary replicates the GBIF xml vocabulary of the IUCN Red List Threat Status categories. It is replicated and augmented here to conform with the VocPub validation requirements and to provide assurance of persistence within Australian jursidicational stewardship." ;
+    sdo:creator <https://linked.data.gov.au/org/des> ;
+    dcterms:publisher <https://linked.data.gov.au/org/ardc> ;
+    dcterms:created "2026-05-30"^^xsd:date ;
+    dcterms:modified "2026-05-30"^^xsd:date ;
+    dcterms:title "Australian profile of the IUCN Threat Status Vocabulary"@en ;
+    skos:prefLabel "IUCN Threat Status Vocabulary"@en ;
+    rdfs:seeAlso <https://www.iucnredlist.org/about/regional> .
+
+<https://linked.data.gov.au/org/des>
+    a sdo:Organization ;
+    rdfs:label "Queensland Department of the Environment, Tourism, Science and Innovation" ;
+    sdo:name "Queensland Department of the Environment, Tourism, Science and Innovation" ;
+    sdo:url "https://www.detsi.qld.gov.au/"^^xsd:anyURI ;
+.
+
+<https://linked.data.gov.au/org/ardc>
+    a sdo:Organization ;
+    rdfs:label "Australian Research Data Commons" ;
+    sdo:name "Australian Research Data Commons" ;
+    sdo:url "https://ardc.edu.au/"^^xsd:anyURI ;
+.
+
+threat:CR a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:CR ;
+    dcterms:identifier "CR" ;
+    skos:altLabel "CR"@en ;
+    skos:notation "CR" ;
+    skos:definition "A taxon is Critically Endangered when the best available evidence indicates that it meets any of the criteria A to E for Critically Endangered (see Section V), and it is therefore considered to be facing an extremely high risk of extinction in the wild."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Critically Endangered"@en .
+
+threat:DD a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:DD ;
+    dcterms:identifier "DD" ;
+    skos:altLabel "DD"@en ;
+    skos:notation "DD" ;
+    skos:definition "A taxon is Data Deficient when there is inadequate information to make a direct, or indirect, assessment of its risk of extinction based on its distribution and/or population status. A taxon in this category may be well studied, and its biology well known, but appropriate data on abundance and/or distribution are lacking. Data Deficient is therefore not a category of threat. Listing of taxa in this category indicates that more information is required and acknowledges the possibility that future research will show that threatened classification is appropriate. It is important to make positive use of whatever data are available. In many cases great care should be exercised in choosing between DD and a threatened status. If the range of a taxon is suspected to be relatively circumscribed, and a considerable period of time has elapsed since the last record of the taxon, threatened status may well be justified."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Data Deficient"@en .
+
+threat:EN a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:EN ;
+    dcterms:identifier "EN" ;
+    skos:altLabel "EN"@en ;
+    skos:notation "EN" ;
+    skos:definition "A taxon is Endangered when the best available evidence indicates that it meets any of the criteria A to E for Endangered (see Section V), and it is therefore considered to be facing a very high risk of extinction in the wild."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Endangered"@en .
+
+threat:EW a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:EW ;
+    dcterms:identifier "EW" ;
+    skos:altLabel "EW"@en ;
+    skos:notation "EW" ;
+    skos:definition "A taxon is Extinct in the Wild when it is known only to survive in cultivation, in captivity or as a naturalized population (or populations) well outside the past range. A taxon is presumed Extinct in the Wild when exhaustive surveys in known and/or expected habitat, at appropriate times (diurnal, seasonal, annual), throughout its historic range have failed to record an individual. Surveys should be over a time frame appropriate to the taxon's life cycle and life form."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Extinct in the Wild"@en .
+
+threat:EX a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:EX ;
+    dcterms:identifier "EX" ;
+    skos:altLabel "EX"@en ;
+    skos:notation "EX" ;
+    skos:definition "A taxon is Extinct when there is no reasonable doubt that the last individual has died. A taxon is presumed Extinct when exhaustive surveys in known and/or expected habitat, at appropriate times (diurnal, seasonal, annual), throughout its historic range have failed to record an individual. Surveys should be over a time frame appropriate to the taxon's life cycle and life form."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Extinct"@en .
+
+threat:LC a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:LC ;
+    dcterms:identifier "LC" ;
+    skos:altLabel "LC"@en ;
+    skos:notation "LC" ;
+    skos:definition "A taxon is Least Concern when it has been evaluated against the criteria and does not qualify for Critically Endangered, Endangered, Vulnerable or Near Threatened. Widespread and abundant taxa are included in this category."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Least Concern"@en .
+
+threat:NA a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:NA ;
+    dcterms:identifier "NA" ;
+    skos:altLabel "NA"@en ;
+    skos:notation "NA" ;
+    skos:definition "Category for a taxon deemed to be ineligible for assessment at a regional level. A taxon may be NA because it is not a wild population or not within its natural range in the region, or because it is a vagrant to the region. It may also be NA because it occurs at very low numbers in the region (i.e. when the regional Red List authority has decided to use a filter to exclude taxa before the assessment procedure) or the taxon may be classified at a lower taxonomic level (e.g. below the level of species or subspecies) than considered eligible by the regional Red List authority. In contrast to other Red List Categories, it is not mandatory to use NA for all taxa to which it applies; but is recommended for taxa where its use is informative."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Not Applicable"@en .
+
+threat:NE a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:NE ;
+    dcterms:identifier "NE" ;
+    skos:altLabel "NE"@en ;
+    skos:notation "NE" ;
+    skos:definition "A taxon is Not Evaluated when it is has not yet been evaluated against the criteria."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Not Evaluated"@en .
+
+threat:NT a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:NT ;
+    dcterms:identifier "NT" ;
+    skos:altLabel "NT"@en ;
+    skos:notation "NT" ;
+    skos:definition "A taxon is Near Threatened when it has been evaluated against the criteria but does not qualify for Critically Endangered, Endangered or Vulnerable now, but is close to qualifying for or is likely to qualify for a threatened category in the near future."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Near Threatened"@en .
+
+threat:RE a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:RE ;
+    dcterms:identifier "RE" ;
+    skos:altLabel "RE"@en ;
+    skos:notation "RE" ;
+    skos:definition "Category for a taxon when there is no reasonable doubt that the last individual potentially capable of reproduction within the region has died or has disappeared from the wild in the region, or when, if it is a former visiting taxon, the last individual has died or disappeared in the wild from the region. The setting of any time limit for listing under RE is left to the discretion of the regional Red List authority, but should not normally pre-date 1500 AD."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Regionally Extinct"@en .
+
+threat:VU a skos:Concept ;
+    rdfs:isDefinedBy gbif-ts:VU ;
+    dcterms:identifier "VU" ;
+    skos:altLabel "VU"@en ;
+    skos:notation "VU" ;
+    skos:definition "A taxon is Vulnerable when the best available evidence indicates that it meets any of the criteria A to E for Vulnerable (see Section V), and it is therefore considered to be facing a high risk of extinction in the wild."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ;  
+    skos:prefLabel "Vulnerable"@en .
+
+ 
