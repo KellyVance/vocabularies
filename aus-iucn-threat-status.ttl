@@ -34,6 +34,16 @@
     sdo:url "https://ardc.edu.au/"^^xsd:anyURI ;
 .
 
+threat:CD a skos:Concept ;
+    rdfs:isDefinedBy threat-cs:CD;
+    dcterms:identifier "CD" ;
+    skos:altLabel "CD"@en ;
+    skos:notation "CD" ;
+    skos:definition "Low risk; is conserved to prevent being near threatened, certain events may lead it to being a higher risk level."@en ;
+    skos:inScheme <https://linked.data.gov.au/def/threat-status-australia> ;
+    skos:topConceptOf <https://linked.data.gov.au/def/threat-status-australia> ; 
+    skos:prefLabel "Conservation Dependent"@en .
+
 threat:CR a skos:Concept ;
     rdfs:isDefinedBy gbif-ts:CR ;
     dcterms:identifier "CR" ;
