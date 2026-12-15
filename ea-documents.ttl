@@ -29,6 +29,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         docs:abstract,
         docs:agenda,
         docs:article,
+		docs:briefing-note,
         docs:career-episode-report,
         docs:communications,
         docs:competency-demo-report,
@@ -107,6 +108,15 @@ docs:article a skos:Concept ;
     skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> ;
     skos:definition """Structured content that is part of the knowledge base. A resource pertaining to a particular subject, commonly in a magazine, newspaper, or academic journal."""@en ;
     skos:prefLabel "Article"@en .
+
+docs:briefing-note a skos:Concept ;
+    dcterms:source "hhttps://linked.data.gov.au/org/engineersaustralia"^^xsd:anyURI ;
+    rdfs:isDefinedBy <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:inScheme <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:definition """A concise, structured document that provides decision-makers with essential information about a specific issue, including relevant background, key considerations, risks and implications. It is intended to support informed decision-making by clearly presenting the issue, its significance and, where appropriate, recommended actions."""@en ;
+    skos:altLabel "Executive Summary"@en ;
+	skos:prefLabel "Briefing Note"@en .
 
 docs:career-episode-report a skos:Concept ;
     dcterms:source "https://linked.data.gov.au/org/engineersaustralia"^^xsd:anyURI ;
