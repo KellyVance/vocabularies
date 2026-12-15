@@ -47,6 +47,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         docs:foa-report,
         docs:foa-segment,
         docs:form,
+		docs:framework,
         docs:guideline,
         docs:identification-company,
         docs:identification-personal,
@@ -69,6 +70,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         docs:registration,
         docs:speech,
         docs:standard,
+		docs:strategy,
         docs:template,
         docs:testimonial,
         docs:training ;
@@ -377,12 +379,21 @@ docs:foa-segment a skos:Concept ;
     skos:prefLabel "Follow-on Activity Segment"@en ;
     skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> .
 
+docs:framework a skos:Concept ;
+    dcterms:source "https://linked.data.gov.au/org/engineersaustralia"^^xsd:anyURI ;
+    rdfs:isDefinedBy <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:definition """A structured approach that establishes the principles, components, roles and relationships necessary to guide and coordinate activities within a particular domain. It provides a consistent basis for governance, implementation and decision-making without necessarily prescribing detailed procedures."""@en ;
+    skos:inScheme <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:prefLabel "Framework"@en ;
+    skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> .
+
 docs:guideline a skos:Concept ;
     dcterms:source "https://linked.data.gov.au/org/engineersaustralia"^^xsd:anyURI ;
     rdfs:isDefinedBy <https://ref.engineersaustralia.org.au/def/ea-documents> ;
     skos:definition """A document that provides recommendations or suggestions for general best practice  rules, principles, or advice. Guidelines are typically to assist a process but do not mandate behaviour."""@en ;
     skos:inScheme <https://ref.engineersaustralia.org.au/def/ea-documents> ;
     skos:notation "GLD" ;
+	skos:altLabel "Guide"@en ;
     skos:prefLabel "Guideline"@en ;
     skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> .
 
@@ -890,7 +901,7 @@ docs:payslip a skos:Concept ;
 docs:policy a skos:Concept ;
     dcterms:source "https://linked.data.gov.au/org/engineersaustralia"^^xsd:anyURI ;
     rdfs:isDefinedBy <https://ref.engineersaustralia.org.au/def/ea-documents> ;
-    skos:definition """A statement of intent that outlines principles that govern decision-making and actions within an organisation or group."""@en ;
+    skos:definition """A formal statement of an organisation's position, principles and mandatory requirements concerning a particular subject. It establishes expectations, responsibilities and rules that govern decisions, behaviours and activities."""@en ;
     skos:scopeNote """Policies define broad principles, Procedures define mandated processes, Handbooks gather keys points of multiple policies and procedures with roles and responsibilities, and Manuals provide detailed mandated instructions on a specific discrete task or sub-process."""@en ;
     skos:inScheme <https://ref.engineersaustralia.org.au/def/ea-documents> ;
     skos:notation "POL" ;
@@ -951,6 +962,14 @@ docs:standard a skos:Concept ;
     skos:inScheme <https://ref.engineersaustralia.org.au/def/ea-documents> ;
     skos:notation "STD" ;
     skos:prefLabel "Standard"@en ;
+    skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> .
+
+docs:strategy a skos:Concept ;
+    dcterms:source "https://linked.data.gov.au/org/engineersaustralia"^^xsd:anyURI ;
+    rdfs:isDefinedBy <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:definition """A high-level plan that establishes an organisation's vision, objectives and priorities for achieving desired outcomes over a defined period. It provides direction for investment, planning and coordinated action."""@en ;
+    skos:inScheme <https://ref.engineersaustralia.org.au/def/ea-documents> ;
+    skos:prefLabel "Strategy"@en ;
     skos:topConceptOf <https://ref.engineersaustralia.org.au/def/ea-documents> .
 
 docs:template a skos:Concept ;
